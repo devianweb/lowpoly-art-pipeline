@@ -1,0 +1,64 @@
+{
+  "kinds": {
+    "prop_small": {
+      "triangles": 600,
+      "materials": 1,
+      "size": [0.1, 1.5],
+      "origin": "ground"
+    },
+    "prop": {
+      "triangles": 1500,
+      "materials": 1,
+      "size": [0.2, 4.0],
+      "origin": "ground"
+    },
+    "prop_large": {
+      "triangles": 3500,
+      "materials": 2,
+      "size": [1.0, 10.0],
+      "origin": "ground"
+    },
+    "weapon": {
+      "triangles": 800,
+      "materials": 1,
+      "size": [0.25, 2.5],
+      "origin": "inside"
+    },
+    "rock": {
+      "triangles": 1200,
+      "materials": 1,
+      "size": [0.2, 5.0],
+      "origin": "ground"
+    },
+    "bush": {
+      "triangles": 2500,
+      "materials": 1,
+      "size": [0.3, 4.0],
+      "origin": "ground"
+    },
+    "tree": {
+      "triangles": 6000,
+      "materials": 2,
+      "size": [2.0, 14.0],
+      "origin": "ground"
+    },
+    "character": {
+      "triangles": 8000,
+      "materials": 1,
+      "size": [1.2, 2.6],
+      "origin": "ground"
+    },
+    "creature": {
+      "triangles": 8000,
+      "materials": 1,
+      "size": [0.4, 5.0],
+      "origin": "ground",
+      "clips": ["Idle", "Walk", "Run", "Attack", "Hit", "Death"]
+    }
+  },
+  "models": {
+    "example_crate": "prop",
+    "example_stump*": "rock"
+  },
+  "accepted": {}
+}

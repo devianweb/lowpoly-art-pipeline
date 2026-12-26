@@ -1,0 +1,47 @@
+{
+  "project": {
+    "name": "My Game",
+    "engine": "generic",
+    "blender": "blender",
+    "art_src_dir": "art-src",
+    "export_dir": "assets",
+    "animations_dir": "assets/animations",
+    "default_props_dir": "assets/props"
+  },
+  "palette": {
+    "wood": ["3a2a1e", "4f3826", "6b4a32", "8a6444"],
+    "stone": ["2e3136", "464a50", "6a6e74", "93969a"],
+    "metal": ["2e3136", "464a50", "6a6e74", "93969a"],
+    "foliage": ["1f2a1a", "2e3c22", "40522c", "5a6a38", "7a8448"],
+    "cloth": ["6f6455", "8f826e", "b8a88e", "d9cdb8"],
+    "accent": ["c07a2a", "f0a850", "ffd890"]
+  },
+  "rig": {
+    "preset": "ual",
+    "body_glb": "",
+    "outfit_glb": "",
+    "fps": 30,
+    "bones": {
+      "root": "root",
+      "pelvis": "pelvis",
+      "spine": ["spine_01", "spine_02", "spine_03"],
+      "neck": "neck_01",
+      "head": "head",
+      "clavicle_l": "clavicle_l",
+      "upperarm_l": "upperarm_l",
+      "lowerarm_l": "lowerarm_l",
+      "hand_l": "hand_l",
+      "clavicle_r": "clavicle_r",
+      "upperarm_r": "upperarm_r",
+      "lowerarm_r": "lowerarm_r",
+      "hand_r": "hand_r",
+      "thigh_l": "thigh_l",
+      "calf_l": "calf_l",
+      "foot_l": "foot_l",
+      "thigh_r": "thigh_r",
+      "calf_r": "calf_r",
+      "foot_r": "foot_r"
+    },
+    "trunk_bounds": [0.245, 0.215, 0.98, 1.50]
+  }
+}
